@@ -3,6 +3,8 @@
 A free, simple todo list. Add tasks, tick them off, filter all / active /
 done, clear completed — everything saved in your browser, no sign-up.
 
+**Try it live:** https://rohan-rusho.github.io/todo-app/
+
 ## Features
 
 - **Add** — type a task and press Enter (or hit Add)
